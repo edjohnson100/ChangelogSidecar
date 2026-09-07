@@ -1,5 +1,5 @@
 # Changelog Sidecar
-**Version:** 1.3.2
+**Version:** 1.3.3
 
 **Author:** Ed Johnson (Making With An EdJ)
 
@@ -20,9 +20,9 @@ Fusion’s built-in version comments are great for the "What," but they don't gi
 * **Data Locality:** Your logs are stored as attributes *inside* the Fusion design file. If you share the file, the history travels with it. *(Note: The recipient must also have Changelog Sidecar installed to view the history).*
 
 ---
-## ✨ What's New in v1.3.2
+## ✨ What's New in v1.3.3
 
-* **Accessibility fix: Font Family / Base Font Size now reach every control.** Previously, changing these in the Theme Manager visibly resized headings and paragraphs but silently skipped buttons, text inputs, the theme dropdown, and the footer — a browser quirk where form controls don't inherit font settings by default. All of the palette's interactive elements now track your Font Family and Base Font Size choices.
+* **Fix: palette could go invisible on a second monitor.** A floating palette restored to a saved position on a different monitor than the one Fusion's window is currently on could be silently invisible (a Fusion limitation, not a bug in the saved coordinates) — the palette now detects this and remaps itself onto Fusion's actual display.
 
 *For older release notes, please see the **[CHANGELOG](CHANGELOG.md)**.*
 

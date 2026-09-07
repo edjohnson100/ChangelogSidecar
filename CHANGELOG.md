@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.3] - 2026-09-07
+
+### Fixed
+- **Multi-monitor: palette could open invisible on a second monitor.** Fusion will not draw a floating palette that sits outside the display its own main window occupies. A saved position could be perfectly valid on a connected monitor and still be invisible, until Fusion's window was dragged over to match it. The palette now reads real display geometry and Fusion's main window frame from the OS (`display_utils.py`, no third-party dependencies) and remaps the saved position onto Fusion's actual display when they don't match. Also adds a standalone `tools/PaletteDisplayCheck` diagnostic script (Scripts and Add-Ins > Scripts) for troubleshooting palette placement without touching the add-in itself.
+
 ## [1.3.2] - 2026-08-08
 
 ### Fixed
